@@ -1,3 +1,46 @@
+# 🚀 TaskFlow – Kanban Task Management Application
+
+A responsive Kanban Board application built using React, TypeScript, and Vite.
+
+## 🌐 Live Demo
+
+https://kanban-board-xrp4.onrender.com
+
+## ✨ Features
+
+- Add, edit, and delete tasks
+- Drag and drop task management
+- To Do, In Progress, and Done columns
+- My Tasks view
+- Team task management
+- Undo and Redo functionality
+- Search tasks
+- IndexedDB local data storage
+- Responsive user interface
+
+## 🛠️ Technologies Used
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Dexie.js
+- IndexedDB
+- dnd-kit
+- Lucide React
+
+## 💻 Run Locally
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd "React Kanban Board 1"
+npm install
+npm run dev
+```
+
+## 👩‍💻 Developer
+
+Pallavi Allagni
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
