@@ -319,6 +319,7 @@ function App() {
     setOpenMenuId(null);
   }
 
+ 
   // LOAD TASKS FROM INDEXEDDB
   useEffect(() => {
     let active = true;
@@ -331,7 +332,7 @@ function App() {
           async () => {
             const count = await db.tasks.count();
 
-            // Add sample tasks on the first visit.
+            // Add sample tasks on first visit.
             if (count === 0) {
               const sampleTasks = initialColumns.flatMap((column) =>
                 column.tasks.map((task) => ({
@@ -349,7 +350,6 @@ function App() {
 
         if (!active) return;
 
-        // Convert database records to the Task type.
         const typedSavedTasks = savedColumns as unknown as SavedTask[];
 
         const restoredColumns: Column[] = initialColumns.map((column) => ({
@@ -370,10 +370,17 @@ function App() {
 
         setCanUndo(false);
         setCanRedo(false);
-
-        setIsLoaded(true);
       } catch (error) {
         console.error("Failed to load tasks:", error);
+
+        if (active) {
+          columnsRef.current = initialColumns;
+          setColumns(initialColumns);
+        }
+      } finally {
+        if (active) {
+          setIsLoaded(true);
+        }
       }
     }
 
@@ -383,6 +390,7 @@ function App() {
       active = false;
     };
   }, []);
+
 
   // SAVE TASKS TO INDEXEDDB
   useEffect(() => {
