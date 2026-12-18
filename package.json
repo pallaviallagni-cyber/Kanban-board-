@@ -1,15 +1,15 @@
+
 {
   "name": "react-kanban-board-1",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-  "dev": "vite",
-  "build": "tsc -b && vite build",
-  "lint": "oxlint .",
-  "preview": "vite preview",
-  "start": "vite --host 0.0.0.0"
-},
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint .",
+    "preview": "vite preview"
+  },
   "dependencies": {
     "@dnd-kit/helpers": "^0.5.3",
     "@dnd-kit/react": "^0.5.3",
